@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Types of AI</title>
+    <meta name="description" content="An interactive, accessible, and responsive educational website explaining the four types of AI: Reactive Machines, Limited Memory, Theory of Mind, and Self-Awareness.">
+    <link rel="stylesheet" href="styles/main.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{
+        "@type": "Question",
+        "name": "Which type of AI is Deep Blue, the chess-playing computer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Reactive Machine. Deep Blue is a classic example of a reactive machine. It reacts to the current state of the board without remembering past moves."
+        }
+      }, {
+        "@type": "Question",
+        "name": "A self-driving car navigating traffic is an example of which AI type?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Limited Memory. Self-driving cars use limited memory to track the speed and direction of other vehicles over a short period."
+        }
+      }, {
+        "@type": "Question",
+        "name": "The ability of an AI to understand human emotions is a characteristic of which AI type?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Theory of Mind. Understanding emotions and intentions is the key characteristic of Theory of Mind AI, which is still in the research phase."
+        }
+      }, {
+        "@type": "Question",
+        "name": "Which type of AI exists only in science fiction at present?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Self-Awareness. True self-aware, conscious AI is currently the realm of science fiction."
+        }
+      }, {
+        "@type": "Question",
+        "name": "What is the main limitation of reactive machines?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "They cannot form memories. The defining limitation of reactive machines is their inability to store memories or learn from past experiences."
+        }
+      }]
+    }
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="reactive-machines.html">Reactive Machines</a></li>
+                <li><a href="limited-memory.html">Limited Memory</a></li>
+                <li><a href="theory-of-mind.html">Theory of Mind</a></li>
+                <li><a href="self-awareness.html">Self-Awareness</a></li>
+                <li><a href="comparison.html">Comparison</a></li>
+                <li><a href="ethics.html">Ethics</a></li>
+                <li><a href="glossary.html">Glossary</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle">Toggle Theme</button>
+    </header>
+
+    <main id="main-content">
+        <section id="quiz">
+            <h1>Test Your Knowledge</h1>
+            <form id="quiz-form">
+                <div class="quiz-question">
+                    <p>1. Which type of AI is Deep Blue, the chess-playing computer?</p>
+                    <label><input type="radio" name="q1" value="a"> Reactive Machine</label>
+                    <label><input type="radio" name="q1" value="b"> Limited Memory</label>
+                    <label><input type="radio" name="q1" value="c"> Theory of Mind</label>
+                    <label><input type="radio" name="q1" value="d"> Self-Awareness</label>
+                </div>
+
+                <div class="quiz-question">
+                    <p>2. A self-driving car navigating traffic is an example of which AI type?</p>
+                    <label><input type="radio" name="q2" value="a"> Reactive Machine</label>
+                    <label><input type="radio" name="q2" value="b"> Limited Memory</label>
+                    <label><input type="radio" name="q2" value="c"> Theory of Mind</label>
+                    <label><input type="radio" name="q2" value="d"> Self-Awareness</label>
+                </div>
+
+                <div class="quiz-question">
+                    <p>3. The ability of an AI to understand human emotions is a characteristic of which AI type?</p>
+                    <label><input type="radio" name="q3" value="a"> Reactive Machine</label>
+                    <label><input type="radio" name="q3" value="b"> Limited Memory</label>
+                    <label><input type="radio" name="q3" value="c"> Theory of Mind</label>
+                    <label><input type="radio" name="q3" value="d"> Self-Awareness</label>
+                </div>
+
+                <div class="quiz-question">
+                    <p>4. Which type of AI exists only in science fiction at present?</p>
+                    <label><input type="radio" name="q4" value="a"> Reactive Machine</label>
+                    <label><input type="radio" name="q4" value="b"> Limited Memory</label>
+                    <label><input type="radio" name="q4" value="c"> Theory of Mind</label>
+                    <label><input type="radio" name="q4" value="d"> Self-Awareness</label>
+                </div>
+
+                <div class="quiz-question">
+                    <p>5. What is the main limitation of reactive machines?</p>
+                    <label><input type="radio" name="q5" value="a"> They are too slow.</label>
+                    <label><input type="radio" name="q5" value="b"> They cannot form memories.</label>
+                    <label><input type="radio" name="q5" value="c"> They are not good at games.</label>
+                    <label><input type="radio" name="q5" value="d"> They are too expensive to build.</label>
+                </div>
+
+                <button type="submit">Submit Quiz</button>
+            </form>
+            <div id="quiz-results"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 AI Education. All rights reserved.</p>
+        <p>Sources: [Link to sources page or list sources here]</p>
+    </footer>
+
+    <script src="js/quiz.js"></script>
+</body>
+</html>

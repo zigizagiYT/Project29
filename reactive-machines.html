@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reactive Machines - Types of AI</title>
+    <meta name="description" content="An interactive, accessible, and responsive educational website explaining the four types of AI: Reactive Machines, Limited Memory, Theory of Mind, and Self-Awareness.">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="reactive-machines.html">Reactive Machines</a></li>
+                <li><a href="limited-memory.html">Limited Memory</a></li>
+                <li><a href="theory-of-mind.html">Theory of Mind</a></li>
+                <li><a href="self-awareness.html">Self-Awareness</a></li>
+                <li><a href="comparison.html">Comparison</a></li>
+                <li><a href="ethics.html">Ethics</a></li>
+                <li><a href="glossary.html">Glossary</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle">Toggle Theme</button>
+    </header>
+
+    <main id="main-content">
+        <section id="reactive-machines">
+            <h1>Reactive Machines</h1>
+            <p>Reactive machines are the most basic type of AI. They are purely reactive and do not have the ability to form memories or use past experiences to inform current decisions.</p>
+
+            <div class="tab-container">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="definition">Definition & Characteristics</button>
+                    <button class="tab-button" data-tab="capabilities">Capabilities vs. Limitations</button>
+                    <button class="tab-button" data-tab="examples">Examples</button>
+                    <button class="tab-button" data-tab="misconceptions">Misconceptions</button>
+                </div>
+
+                <div id="definition" class="tab-content active">
+                    <h2>Definition and Core Characteristics</h2>
+                    <ul>
+                        <li>They perceive the world directly and act on what they see.</li>
+                        <li>They don't have a concept of the "world" and cannot function beyond the specific tasks they are designed for.</li>
+                        <li>They are designed for a narrow purpose and will produce a predictable output for a given input.</li>
+                    </ul>
+                </div>
+
+                <div id="capabilities" class="tab-content">
+                    <h2>Capabilities vs. Limitations</h2>
+                    <h3>Capabilities:</h3>
+                    <ul>
+                        <li>Can be masters of a specific game, like chess or Go.</li>
+                        <li>Can perform specific tasks with high precision and speed.</li>
+                    </ul>
+                    <h3>Limitations:</h3>
+                    <ul>
+                        <li>Cannot learn from past actions.</li>
+                        <li>Lack of memory means they can't improve over time through experience.</li>
+                        <li>Cannot function outside of their pre-programmed context.</li>
+                    </ul>
+                </div>
+
+                <div id="examples" class="tab-content">
+                    <h2>Real-world Status and Examples</h2>
+                    <p>Reactive machines are a well-established technology.</p>
+                    <ul>
+                        <li><strong>Deep Blue:</strong> The IBM chess computer that defeated Garry Kasparov in 1997 is a classic example. It identified the pieces on the board and knew the rules of chess, but it didn't "remember" past moves, other than to know the current state of the board.</li>
+                        <li><strong>Spam filters:</strong> Many basic spam filters are reactive machines. They identify emails as spam based on certain keywords or patterns, without learning from your past actions.</li>
+                    </ul>
+                </div>
+
+                <div id="misconceptions" class="tab-content">
+                    <h2>Common Misconceptions</h2>
+                    <p>A common misconception is that machines like Deep Blue are "thinking" in a human-like way. In reality, they are using immense computational power to evaluate a huge number of possible moves and choose the best one, without any understanding or consciousness.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 AI Education. All rights reserved.</p>
+        <p>Sources: [Link to sources page or list sources here]</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
